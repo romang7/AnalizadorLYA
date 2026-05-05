@@ -1,0 +1,52 @@
+=, 0, , cantidad
+=, 0, , i
+=, 0, , mayor
+=, 0, , posicionMayor
+=, 1, , lugar
+=, 0, , lista[0]
+=, 0, , lista[1]
+=, 0, , lista[2]
+=, 0, , lista[3]
+=, 0, , lista[4]
+=, 0, , lista[5]
+=, 0, , lista[6]
+=, 0, , lista[7]
+=, 0, , lista[8]
+=, 0, , lista[9]
+escribir, , , cantidad
+>, cantidad, 10, t0
+si, t0, , Lt0
+goto, , , Lt1
+final, , , Lt0
+asignar, 0, , i
+para, i, cantidad, Lt3
+label, , , Lt2
+mostrar, , , -> INICIO DEL FOR
+mostrar, lugar, , 
+escribir, , , lista[i]
++, lugar, 1, t1
+=, t1,  , lugar
+añadir, i, 1, i
+goto, , , Lt2
+etiqueta, , , Lt3
+=, lista[0], , mayor
+=, 0, , posicionMayor
+asignar, 0, , i
+para, i, cantidad, Lt5
+label, , , Lt4
+mostrar, , , -> INICIO DEL FOR
+>, lista[i], mayor, t2
+si, t2, , Lt6
+=, lista[i], , mayor
+=, i, , posicionMayor
+goto, , , Lt7
+final, , , Lt6
+final, , , Lt7
+añadir, i, 1, i
+goto, , , Lt4
+etiqueta, , , Lt5
+mostrar, mayor, , 
++, posicionMayor, 1, t3
+=, t3,  , posicionMayor
+mostrar, posicionMayor, , 
+final, , , Lt1

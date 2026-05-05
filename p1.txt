@@ -1,0 +1,31 @@
+'DemoDinamico' {
+    
+    var entero cantidad = 0;
+    var entero i = 0;
+
+    mostrar = ("--- SISTEMA DE ARREGLOS DINAMICOS ---");
+    mostrar = ("¿Cuantos alumnos vas a registrar?");
+    
+    // 1. Pedimos el tamaño 'n'
+    escribir(cantidad);
+
+    // 2. Creamos el arreglo de ese tamaño exacto
+    // Sintaxis nueva: [nombre] = nuevo[variable];
+    [notas] = nuevo[cantidad];
+
+    mostrar = ("Se ha reservado espacio para " + cantidad + " alumnos.");
+    mostrar = ("Por favor ingresa las notas:");
+
+    // 3. Llenamos el arreglo (usando la variable 'cantidad' como límite)
+    para (i = 0; i < cantidad; i = i + 1) {
+        mostrar = ("Nota del alumno " + i + ":");
+        escribir(notas[i]);
+    }
+
+    mostrar = ("--- Mostrando Resultados ---");
+    
+    // 4. Mostramos lo guardado
+    para (i = 0; i < cantidad; i = i + 1) {
+        mostrar = ("Alumno " + i + ": " + notas[i]);
+    }
+}

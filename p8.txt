@@ -1,0 +1,54 @@
+'ComparadorConPosicion' {
+
+    // 1. Declaramos variables
+    var entero cantidad = 0;
+    var entero i = 0;
+    var entero mayor = 0;
+    var entero posicionMayor = 0; // <--- NUEVA VARIABLE: Para guardar el índice
+	var entero lugar = 1;
+    
+    // 2. Declaramos el arreglo Buffer
+    [lista] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+
+    mostrar = ("--- COMPARADOR DE NUMEROS ---");
+    mostrar = ("¿Cuantos numeros vas a comparar? (Maximo 10):");
+    
+    escribir(cantidad);
+
+    si (cantidad > 10) {
+        mostrar = ("Error: El maximo permitido es 10.");
+    } sino {
+        
+        mostrar = ("--- Ingresa los numeros ---");
+
+        // 3. Llenamos el arreglo
+        para (i = 0; i < cantidad; i = i + 1) {
+            mostrar = ("Dame el numero en posicion " + lugar + ":");
+            escribir(lista[i]);
+		lugar=lugar+1;
+        }
+
+        mostrar = ("--- Calculando el mayor ---");
+
+        // 4. Algoritmo para encontrar el mayor y su posición
+        
+        // Inicializamos con el primero
+        mayor = lista[0];
+        posicionMayor = 0; // <--- Asumimos que el primero es el mayor al inicio
+
+        // Recorremos
+        para (i = 0; i < cantidad; i = i + 1) {
+            
+            // Si encontramos uno más grande...
+            si (lista[i] > mayor) {
+                mayor = lista[i];     // Guardamos el valor
+                posicionMayor = i;    // <--- GUARDAMOS LA POSICIÓN ACTUAL
+            }
+        }
+
+        // 5. Resultados
+        mostrar = ("El numero mas grande es: " + mayor);
+	posicionMayor = posicionMayor+1;
+        mostrar = ("Se encuentra en la posicion: " + posicionMayor);
+    }
+}

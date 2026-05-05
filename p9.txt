@@ -1,0 +1,12 @@
+'flot'{
+var flotante a;
+var flotante b;
+var flotante c;
+
+a=1.1;
+b=2.2;
+
+c = a+b;
+
+mostrar = (c);
+}
